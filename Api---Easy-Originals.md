@@ -1,4 +1,5 @@
 # Comic
+## List comics
 `GET`
 [/v1/comic/list]()
 
